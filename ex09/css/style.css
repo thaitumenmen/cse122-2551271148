@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    padding: 24px 12px;
+    background-color: #e8eef5;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.the-cv {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cot-trai {
+    padding: 28px 20px;
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 16px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    font-size: 40px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ho-ten {
+    margin: 0;
+    text-align: center;
+    font-size: 22px;
+}
+
+.chuc-danh {
+    margin: 4px 0 20px;
+    text-align: center;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.thong-tin {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.icon {
+    margin-right: 6px;
+}
+
+.cot-phai {
+    padding: 28px;
+    background-color: #FFFFFF;
+}
+
+.cot-phai h3 {
+    margin: 20px 0 10px;
+    padding-bottom: 6px;
+    color: #1565C0;
+    border-bottom: 2px solid #e3ebf5;
+    font-size: 17px;
+}
+
+.cot-phai h3:first-child {
+    margin-top: 0;
+}
+
+.cot-phai p {
+    margin: 0 0 8px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.ds-ky-nang {
+    margin: 0 0 8px;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    padding: 6px 16px;
+    background-color: #e3ebf5;
+    color: #1565C0;
+    font-weight: 600;
+    border-radius: 999px;
+}
+
+.ds-lien-ket a {
+    color: #1565C0;
+}
+
+@media (max-width: 700px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+}
