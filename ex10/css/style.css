@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    padding: 24px 12px;
+    background-color: #eef4f3;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+    padding: 20px 26px;
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.the-form header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+form {
+    padding: 22px 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.o-nhap {
+    margin-bottom: 16px;
+}
+
+.o-nhap label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #334155;
+    font-size: 14px;
+}
+
+.o-nhap input,
+.o-nhap select,
+.o-nhap textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.o-nhap textarea {
+    resize: vertical;
+}
+
+.o-khem {
+    margin-bottom: 18px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.o-khem input {
+    justify-self: center;
+    width: 16px;
+    height: 16px;
+}
+
+.o-khem label {
+    color: #334155;
+}
+
+.o-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.nut-gui {
+    padding: 10px 22px;
+    background-color: #0f766e;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nut-lai {
+    padding: 10px 22px;
+    background-color: #e2e8f0;
+    color: #334155;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+}
