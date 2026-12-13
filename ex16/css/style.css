@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #f3f4f6;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ung-dung {
+    width: 600px;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    background-color: #6d28d9;
+    color: #FFFFFF;
+    padding: 18px 24px;
+}
+
+header h1 {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.92;
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #ddd6fe;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1f2937;
+    outline: none;
+}
+
+.thanh-nhap input:focus {
+    border-color: #6d28d9;
+}
+
+.nut-them {
+    background-color: #6d28d9;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.nut-them:hover {
+    background-color: #5b21b6;
+}
+
+.danh-sach {
+    list-style: none;
+    margin: 0;
+    padding: 0 24px;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px dashed #ede9fe;
+    cursor: pointer;
+}
+
+.o-kiem {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #c4b5fd;
+    border-radius: 5px;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.danh-sach li.done .o-kiem {
+    background-color: #6d28d9;
+    border-color: #6d28d9;
+}
+
+.ten-viec {
+    flex: 1;
+    font-size: 14px;
+    color: #1f2937;
+}
+
+.danh-sach li.done .ten-viec {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.nut-xoa {
+    background-color: #fde2e2;
+    color: #b91c1c;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.nut-xoa:hover {
+    background-color: #fecaca;
+}
+
+.chan-trang {
+    padding: 14px 24px 18px;
+    color: #6b7280;
+    font-size: 13px;
+}
