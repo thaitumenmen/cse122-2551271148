@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <form class="the-dk" id="form-dang-ky" novalidate>
+        <h1>Đăng ký tài khoản</h1>
+        <p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+        <div class="nhom-truong">
+            <label for="ho-ten">Họ và tên</label>
+            <input type="text" id="ho-ten" name="hoTen" placeholder="Nhập họ và tên">
+            <div class="tb" id="tb-ho-ten"></div>
+        </div>
+
+        <div class="nhom-truong">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn">
+            <div class="tb" id="tb-email"></div>
+        </div>
+
+        <div class="nhom-truong">
+            <label for="mat-khau">Mật khẩu</label>
+            <input type="password" id="mat-khau" name="matKhau" placeholder="Ít nhất 6 ký tự">
+            <div class="tb" id="tb-mat-khau"></div>
+        </div>
+
+        <div class="nhom-truong">
+            <label for="xac-nhan">Xác nhận mật khẩu</label>
+            <input type="password" id="xac-nhan" name="xacNhan" placeholder="Nhập lại mật khẩu">
+            <div class="tb" id="tb-xac-nhan"></div>
+        </div>
+
+        <button type="submit">Đăng ký</button>
+        <div class="tb-tong" id="tb-tong"></div>
+    </form>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
