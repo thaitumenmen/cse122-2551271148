@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bo-cuc-cong">
+  <header class="vung-banner">
+    <img class="logo" src="images/LogoTT.gif" alt="Logo Trung Tâm Tin học">
+    <h1 class="tieu-de-banner">Hệ thống bài tập Lập trình Web</h1>
+  </header>
+
+  <nav class="vung-menu" aria-label="Danh mục bài tập">
+    <ul class="danh-sach-menu">
+      <li><a href="#html" aria-current="page">Ngôn ngữ HTML</a></li>
+      <li><a href="#javascript">Ngôn ngữ JavaScript</a></li>
+      <li><a href="#doi-tuong-js">Các đối tượng trong JavaScript</a></li>
+      <li><a href="#css-hien-dai">CSS và bố cục hiện đại</a></li>
+    </ul>
+  </nav>
+
+  <main class="vung-chinh" id="html">
+    <h2 class="tieu-de-noi-dung">Bài tập HTML cơ bản</h2>
+
+    <ul class="thanh-chu-de" aria-label="Danh sách bài nhỏ">
+      <li>Đảo chuỗi</li>
+      <li>Phân tích chuỗi</li>
+      <li>Tìm và thay thế</li>
+    </ul>
+
+    <section class="hop-de-bai" aria-label="Nội dung bài tập">
+      <p class="mo-ta-de">Thiết kế trang web có nội dung như sau:</p>
+      <div class="noi-dung-mau">
+        <p>Trung Tâm Tin học – ĐH KHTN</p>
+        <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+      </div>
+    </section>
+  </main>
+
+  <aside class="vung-quang-cao" aria-label="Quảng cáo">
+    <a href="#qc1">
+      <img src="images/Qcao01.gif" alt="Quảng cáo 1">
+    </a>
+    <a href="#qc2">
+      <img src="images/Qcao02.gif" alt="Quảng cáo 2">
+    </a>
+  </aside>
+</body>
+</html>
