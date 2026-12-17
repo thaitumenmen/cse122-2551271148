@@ -1,0 +1,181 @@
+:root {
+  --nen-trang: #0e1318;
+  --nen-khung: #1c2226;
+  --nen-nut: #232a31;
+  --vien-nut: #3b444e;
+  --chu-nut: #e2e8f0;
+  --xanh-chon: #0d6efd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+  background-color: var(--nen-trang);
+  color: var(--chu-nut);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.trang-chinh {
+  width: 100%;
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.bo-loc-svg {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.khung-anh {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--nen-khung);
+  border-radius: 12px;
+  padding: 26px 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.anh-hieu-ung {
+  display: block;
+  max-width: 260px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
+}
+
+.chu-nghe-thuat {
+  margin: 16px 0 0;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #c69320 0%, #f5dc7f 50%, #c89428 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 760px;
+}
+
+.nut-hieu-ung {
+  padding: 10px 16px;
+  border: 1px solid var(--vien-nut);
+  border-radius: 8px;
+  background-color: var(--nen-nut);
+  color: var(--chu-nut);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.nut-hieu-ung:hover {
+  background-color: #2c353f;
+  border-color: #52606e;
+}
+
+.nut-hieu-ung:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.nut-hieu-ung.dang-chon {
+  background-color: var(--xanh-chon);
+  border-color: var(--xanh-chon);
+  color: #ffffff;
+}
+
+/* 13 hiệu ứng CSS3 Filter, Transform & SVG Filter */
+.eff-gray {
+  filter: grayscale(1);
+}
+
+.eff-xray {
+  filter: grayscale(1) invert(1);
+}
+
+.eff-invert {
+  filter: invert(1);
+}
+
+.eff-fliph {
+  transform: scaleX(-1);
+}
+
+.eff-flipv {
+  transform: scaleY(-1);
+}
+
+.eff-glow {
+  filter: drop-shadow(0 0 12px #facc15) drop-shadow(0 0 24px rgba(245, 158, 11, 0.85));
+}
+
+.eff-shadow {
+  filter: drop-shadow(6px 6px 5px rgba(255, 255, 255, 0.35));
+}
+
+.eff-bold-shadow {
+  filter: drop-shadow(10px 10px 0 rgba(255, 255, 255, 0.4)) drop-shadow(14px 14px 10px rgba(0, 0, 0, 0.9));
+}
+
+.eff-dropshadow {
+  filter: drop-shadow(8px 10px 10px rgba(244, 63, 94, 0.65));
+}
+
+.eff-blur {
+  filter: blur(4px);
+}
+
+.eff-wave {
+  filter: url(#song);
+}
+
+.eff-mask {
+  -webkit-mask-image: radial-gradient(circle, #000000 42%, transparent 82%);
+  mask-image: radial-gradient(circle, #000000 42%, transparent 82%);
+}
+
+.eff-alpha {
+  filter: opacity(0.42);
+}
+
+@media (max-width: 600px) {
+  .khung-anh {
+    padding: 20px 18px;
+  }
+
+  .chu-nghe-thuat {
+    font-size: 24px;
+  }
+
+  .nut-hieu-ung {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
